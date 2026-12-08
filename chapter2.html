@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 2 – Chest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "c2",
+  title: "Chapter 2 · Chest",
+  intro: `<p>The PA and lateral chest: how they are positioned, every structure labelled on them, and how to judge a good chest image.</p>
+<div class="box"><b>Source</b>Video 4 (Chest Radiographic Anatomy). All labels are from it. Video 3 is over Drive's 10 MB limit, so the positioning points are standard chest technique.</div>`,
+  prev: ["chapter1.html", "Previous Chapter"],
+  next: ["chapter3.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Routine projections and how they are taken",
+      html: `
+<p><b>Routine projections of the chest:</b> <b>PA</b> and <b>Lateral</b>.</p>
+<table>
+<tr><th></th><th>PA chest</th><th>Lateral chest</th></tr>
+<tr><td>Position</td><td>Erect, chest against the detector, shoulders rolled forward</td><td>Erect, <b>left side</b> against the detector, arms raised</td></tr>
+<tr><td>Why</td><td>Rolling the shoulders forward moves the <b>scapulae out of the lung fields</b>; PA keeps the heart close to the detector (less magnification)</td><td>Left lateral keeps the <b>heart</b> closer to the detector, so it's less magnified</td></tr>
+<tr><td>Centring</td><td>About <b>T7</b> (around the inferior angle of the scapula)</td><td>About <b>T7</b>, mid-coronal plane</td></tr>
+<tr><td>Breathing</td><td colspan="2">Exposure on the <b>second full inspiration</b>; SID <b>180 cm (72 in)</b></td></tr>
+</table>
+<div class="box"><b>Why erect?</b>Air rises and fluid falls, so air–fluid levels can be seen, and the diaphragm moves lower for better lung expansion.</div>`,
+      quiz: [
+        ["The routine projections of the chest are:", "PA and lateral", "AP and oblique", "AP and axial", "Lateral and decubitus only"],
+        ["Rolling the shoulders forward on a PA chest:", "Moves the scapulae out of the lung fields", "Raises the diaphragm", "Shows the trachea better", "Reduces the SID"],
+        ["The standard SID for a chest radiograph is:", "180 cm (72 in)", "100 cm (40 in)", "50 cm", "300 cm"],
+        ["A routine lateral chest is usually taken with the patient's ___ side against the detector.", "Left", "Right", "Anterior", "Posterior"],
+        ["Why is the chest taken erect?", "To show air–fluid levels and let the diaphragm move down", "To magnify the heart", "To reduce the exposure time to zero", "To show the femur"]
+      ]
+    },
+    {
+      title: "PA projection of the chest: labelled anatomy and criteria",
+      html: `
+<p><b>Structures labelled on the PA chest (video 4):</b></p>
+<ul>
+<li><b>Apices</b> (lung tops) must be included above the clavicles.</li>
+<li><b>SC joints</b> should be the <b>same distance from the spine</b>, which means <b>no rotation</b>.</li>
+<li><b>Trachea</b> should be in the midline, filled with air.</li>
+<li><b>Thoracic vertebrae</b> should be faintly seen through the heart shadow (correct exposure).</li>
+<li><b>Carina</b>: where the trachea splits into the right and left main bronchi.</li>
+<li><b>Heart shadow</b>.</li>
+<li><b>Costophrenic angles</b>: both must be included and sharp; fluid blunts them.</li>
+<li><b>Fundus of the stomach / gastric bubble</b> under the left hemidiaphragm.</li>
+</ul>
+<h3>Evaluation criteria</h3>
+<ul>
+<li><b>Full inspiration</b>: at least <b>10 posterior ribs</b> visible above the diaphragm.</li>
+<li><b>No rotation</b>: SC joints are equal.</li>
+<li><b>Scapulae</b> are outside the lung fields.</li>
+<li>Apices to costophrenic angles are all included.</li>
+</ul>`,
+      quiz: [
+        ["On a PA chest, equal distances from the SC joints to the spine show:", "No rotation", "Full inspiration", "Correct SID", "A left marker"],
+        ["The carina is where the:", "Trachea divides into the main bronchi", "Aorta leaves the heart", "Oesophagus enters the stomach", "Ribs join the sternum"],
+        ["Full inspiration on a PA chest is shown by at least ___ posterior ribs above the diaphragm.", "10", "5", "7", "14"],
+        ["Blunted costophrenic angles may mean:", "Fluid in the pleural space", "Perfect positioning", "Rotation of the pelvis", "Correct exposure"],
+        ["The gastric bubble is seen under the:", "Left hemidiaphragm", "Right hemidiaphragm", "Right clavicle", "Sternum"]
+      ]
+    },
+    {
+      title: "Lateral projection of the chest: labelled anatomy",
+      html: `
+<p><b>Structures labelled on the lateral chest (video 4):</b></p>
+<ul>
+<li><b>Lung apices</b>, <b>trachea</b>, <b>sternum</b> (anterior).</li>
+<li><b>Scapula</b> overlying the upper posterior chest.</li>
+<li><b>Anterior ribs</b> and <b>posterior ribs</b>.</li>
+<li><b>Hilar region</b>: where the bronchi and vessels enter the lungs.</li>
+<li><b>Heart shadow</b>.</li>
+<li><b>Thoracic vertebrae</b> (posterior).</li>
+<li><b>Diaphragm</b> and the <b>costophrenic angles</b> (posterior).</li>
+<li><b>Gastric bubble</b>.</li>
+</ul>
+<h3>Evaluation criteria</h3>
+<ul>
+<li>Arms raised so the humeri don't overlap the lungs.</li>
+<li><b>Posterior ribs superimposed</b> (no rotation).</li>
+<li>Apices to the posterior costophrenic angles all included.</li>
+<li>The sternum is seen in profile.</li>
+</ul>`,
+      quiz: [
+        ["On a lateral chest, superimposed posterior ribs show:", "No rotation", "Full expiration", "A right marker", "Fluid"],
+        ["Which structure is most anterior on the lateral chest?", "Sternum", "Thoracic vertebrae", "Scapula", "Posterior ribs"],
+        ["The hilar region is where the:", "Bronchi and vessels enter the lungs", "Trachea starts", "Diaphragm attaches to the spine", "Heart ends"],
+        ["On a lateral chest the arms are:", "Raised above the head", "Hanging by the sides", "Behind the back", "Crossed over the chest"],
+        ["The lowest point of the lungs on the lateral is the:", "Posterior costophrenic angle", "Apex", "Carina", "Hilum"]
+      ]
+    }
+  ],
+  review: [
+    ["The trachea on a PA chest should be:", "In the midline", "Deviated to the left", "Hidden", "Below the diaphragm"],
+    ["Lung apices are found:", "Above the clavicles", "At the diaphragm", "Behind the heart only", "In the abdomen"],
+    ["Thoracic vertebrae seen faintly through the heart on a PA chest show:", "Adequate exposure", "Rotation", "Expiration", "Motion"],
+    ["The PA chest is preferred over AP because:", "The heart is closer to the detector (less magnification)", "It uses less SID", "It shows the scapulae better", "It is always supine"],
+    ["The chest CR is centred at approximately:", "T7", "C3", "L4", "S2"],
+    ["The exposure is taken on:", "The second full inspiration", "Full expiration", "Shallow breathing", "Swallowing"],
+    ["Costophrenic angles are formed by the:", "Diaphragm and the chest wall (ribs)", "Trachea and carina", "Heart and sternum", "Clavicle and scapula"],
+    ["The heart shadow on a PA chest lies:", "Mostly left of midline", "Entirely right of midline", "Above the clavicles", "Below the diaphragm"],
+    ["Which structure is labelled on BOTH the PA and the lateral chest in the video?", "Heart shadow", "Femoral head", "Olecranon", "Scaphoid"],
+    ["The scapula on a lateral chest projects over the:", "Upper posterior chest", "Anterior abdomen", "Heart only", "Sternum"],
+    ["If the SC joints are unequal on a PA chest, the patient is:", "Rotated", "Correctly positioned", "In expiration", "Too far from the tube"],
+    ["How many posterior ribs above the diaphragm show a good inspiration?", "10", "4", "6", "12 anterior"],
+    ["The gastric bubble contains:", "Air in the stomach fundus", "Fluid in the lungs", "Contrast", "Blood"],
+    ["The lateral chest uses the left side against the detector to:", "Reduce magnification of the heart", "See the right lung only", "Show the stomach", "Avoid the arms"],
+    ["Which view best shows the area behind the heart and the posterior costophrenic angles?", "Lateral chest", "PA chest", "AP soft-tissue neck", "Oblique wrist"],
+    ["Anterior and posterior ribs are labelled on the:", "Lateral chest", "AP neck", "Frog-leg hip", "AP forearm"],
+    ["Air-fluid levels are best seen when the patient is:", "Erect", "Supine", "Prone", "Trendelenburg"],
+    ["Which is a sign of poor inspiration?", "Fewer than 10 posterior ribs above the diaphragm", "Sharp costophrenic angles", "Equal SC joints", "Midline trachea"],
+    ["The carina is usually at about the level of:", "T4–T5", "C1", "L3", "T12"],
+    ["The structures that must be included from top to bottom on a PA chest are:", "Apices to costophrenic angles", "Clavicles to the heart only", "Neck to pelvis", "Sternum only"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

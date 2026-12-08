@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 8 – Knee and Patella</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "c8",
+  title: "Chapter 8 · Knee and Patella",
+  intro: `<p>Knee anatomy, the AP, oblique and lateral knee, and the patella views (PA, lateral, tangential).</p>
+<div class="box"><b>Source</b>Videos 16–17 are over Drive's 10 MB download limit, so this chapter uses standard knee and patella positioning. Send me videos 16–17 and I'll match it to them exactly.</div>`,
+  prev: ["chapter7.html", "Previous Chapter"],
+  next: ["chapter9.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Anatomy of the knee and patella",
+      html: `
+<ul>
+<li><b>Distal femur</b>: <b>medial and lateral condyles</b> (the medial is larger and lower), <b>epicondyles</b>, <b>intercondylar fossa</b> (notch between the condyles at the back), <b>patellar surface</b>.</li>
+<li><b>Proximal tibia</b>: <b>tibial plateaus</b> (medial and lateral condyles), <b>intercondylar eminence</b> (tibial spines), <b>tibial tuberosity</b> (front bump where the patellar ligament attaches).</li>
+<li><b>Fibula</b>: the <b>fibular head</b> is lateral and slightly posterior; it forms the <b>proximal tibiofibular joint</b>. The fibula is <b>not</b> part of the knee joint.</li>
+<li><b>Patella</b>: the <b>largest sesamoid bone</b>, inside the quadriceps tendon. <b>Base</b> = top, <b>apex</b> = bottom. Forms the <b>patellofemoral joint</b>.</li>
+</ul>`,
+      quiz: [
+        ["The patella is the body's largest:", "Sesamoid bone", "Long bone", "Flat bone", "Carpal bone"],
+        ["The notch between the femoral condyles posteriorly is the:", "Intercondylar fossa", "Tibial plateau", "Patellar surface", "Trochlear notch"],
+        ["The tibial spines are also called the:", "Intercondylar eminence", "Tibial tuberosity", "Malleoli", "Condyles"],
+        ["The fibular head lies:", "Laterally and slightly posteriorly", "Medially", "Anterior to the patella", "Above the femur"],
+        ["The bottom tip of the patella is the:", "Apex", "Base", "Tuberosity", "Condyle"]
+      ]
+    },
+    {
+      title: "Routine knee projections",
+      html: `
+<table>
+<tr><th>Projection</th><th>Key points</th></tr>
+<tr><td><b>AP knee</b></td><td>Supine, leg rotated about 3–5° internally. CR <b>1.25 cm (½ in) distal to the patellar apex</b>. CR angle depends on ASIS-to-tabletop thickness: <b>under 19 cm → 3–5° caudad</b>, <b>19–24 cm → 0°</b>, <b>over 24 cm → 3–5° cephalad</b>. Shows an open femorotibial joint space.</td></tr>
+<tr><td><b>AP oblique (medial rotation 45°)</b></td><td>Opens the <b>proximal tibiofibular joint</b>; the <b>fibular head is free</b> of the tibia; lateral condyles in profile.</td></tr>
+<tr><td><b>AP oblique (lateral rotation 45°)</b></td><td>The fibula is superimposed on the tibia; medial condyles in profile.</td></tr>
+<tr><td><b>Lateral knee</b></td><td>Lying on the affected side, knee flexed <b>20–30°</b>; CR <b>5–7° cephalad</b> so the femoral condyles superimpose. The <b>patellofemoral joint is open</b>. Shows joint effusion.</td></tr>
+</table>
+<div class="box"><b>Why only 20–30° flexion?</b>More flexion tightens the muscles and tendons and can pull a fractured patella apart.</div>`,
+      quiz: [
+        ["The CR for an AP knee is:", "½ in (1.25 cm) distal to the patellar apex", "At the tibial tuberosity", "At the patellar base", "2 in above the patella"],
+        ["For an AP knee with an ASIS-to-tabletop measurement under 19 cm, the CR is angled:", "3–5° caudad", "3–5° cephalad", "0°", "15° cephalad"],
+        ["Which knee oblique shows the proximal tibiofibular joint open?", "45° medial (internal) rotation", "45° lateral rotation", "AP", "Lateral"],
+        ["For a lateral knee, the knee is flexed:", "20–30°", "90°", "0°", "45–60°"],
+        ["The CR for a lateral knee is angled:", "5–7° cephalad", "15° caudad", "30° cephalad", "0°"]
+      ]
+    },
+    {
+      title: "Patella projections and the intercondylar fossa",
+      html: `
+<ul>
+<li><b>PA patella</b>: prone (patella closer to the detector = sharper image); the patella is seen through the femur.</li>
+<li><b>Lateral patella</b>: knee flexed only <b>5–10°</b>, to protect a possibly fractured patella.</li>
+<li><b>Tangential ("sunrise") views</b>: show the <b>patellofemoral joint space</b> and the patella in profile.
+  <ul><li><b>Merchant</b>: bilateral, supine, knees flexed about 40°.</li><li><b>Settegast</b>: prone, knee flexed at least 90° (not if a fracture is suspected).</li><li><b>Hughston</b>: prone, knee flexed about 55°.</li></ul></li>
+<li><b>Intercondylar fossa ("tunnel") views</b>: <b>Camp-Coventry</b> (prone PA axial) and <b>Holmblad</b> (kneeling). Show the fossa, tibial spines and loose bodies.</li>
+</ul>`,
+      quiz: [
+        ["The patellofemoral joint space is best shown on a:", "Tangential (sunrise) view", "AP knee", "Medial oblique", "PA hand"],
+        ["The Merchant method is a:", "Bilateral tangential patella view", "Hip view", "Shoulder view", "Lumbar view"],
+        ["For a lateral patella with suspected fracture, the knee is flexed:", "5–10° only", "90°", "45°", "120°"],
+        ["Which method should not be used if a patellar fracture is suspected, because of the deep knee flexion?", "Settegast", "Merchant", "PA patella", "AP knee"],
+        ["The Camp-Coventry and Holmblad methods show the:", "Intercondylar fossa", "Patellar apex only", "Proximal tibiofibular joint", "Ankle mortise"]
+      ]
+    }
+  ],
+  review: [
+    ["The larger femoral condyle is the:", "Medial", "Lateral", "Both equal", "Posterior"],
+    ["The patellar ligament attaches to the:", "Tibial tuberosity", "Fibular head", "Femoral condyle", "Intercondylar eminence"],
+    ["Is the fibula part of the knee joint?", "No", "Yes, it bears most weight", "Only in children", "Only laterally"],
+    ["The patellofemoral joint is between the:", "Patella and femur", "Tibia and fibula", "Femur and tibia", "Patella and tibia"],
+    ["The top of the patella is the:", "Base", "Apex", "Tuberosity", "Fossa"],
+    ["The tibial plateaus are the:", "Flat top surfaces of the tibial condyles", "Patellar surfaces", "Fibular heads", "Femoral epicondyles"],
+    ["For an AP knee with an ASIS-to-tabletop measurement of 19–24 cm, the CR angle is:", "0°", "5° caudad", "5° cephalad", "10° cephalad"],
+    ["For an AP knee with an ASIS-to-tabletop measurement over 24 cm, the CR angle is:", "3–5° cephalad", "3–5° caudad", "0°", "45° cephalad"],
+    ["On a good AP knee, the femorotibial joint space is:", "Open", "Closed", "Superimposed on the patella", "Not included"],
+    ["On a medial oblique knee, the fibular head is:", "Free of the tibia", "Superimposed on the tibia", "Not seen", "Over the patella"],
+    ["On a lateral oblique knee, the fibula is:", "Superimposed on the tibia", "Completely free", "Not included", "Above the femur"],
+    ["On a correct lateral knee, the femoral condyles are:", "Superimposed", "Separated by 2 cm", "Hidden", "Rotated"],
+    ["The cephalad CR angle on a lateral knee compensates for the:", "Medial condyle being lower (longer)", "Patella being thick", "Fibula", "Tibial tuberosity"],
+    ["The PA patella is preferred over AP because:", "The patella is closer to the detector (sharper image)", "It needs no marker", "It shows the hip", "It uses less SID only"],
+    ["The \"sunrise\" view shows the patella:", "In profile, with the patellofemoral joint", "Through the femur", "Superimposed on the tibia", "With the ankle"],
+    ["The Hughston method uses knee flexion of about:", "55°", "10°", "90°", "0°"],
+    ["The Merchant method is done with the patient:", "Supine, knees flexed about 40°", "Standing on one leg", "Prone, knee flexed 120°", "Kneeling"],
+    ["Loose bodies in the knee joint can be shown on:", "Intercondylar fossa (tunnel) views", "PA chest", "AP neck", "Frog-leg"],
+    ["The Holmblad method is done with the patient:", "Kneeling", "Supine", "Lateral recumbent", "Erect AP"],
+    ["Excess flexion on a lateral knee with a patellar fracture could:", "Pull the fragments apart", "Improve the image", "Reduce dose", "Close the joint"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

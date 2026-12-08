@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 10 – Contrast Studies Labelling Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "c10",
+  title: "Chapter 10 · Contrast Studies (Radiograph Labelling Lab)",
+  intro: `<p>Everything from the 35-film "Radiograph Labelling Lab – ABD FLUR" file in your folder: barium studies of the GI tract, the biliary tract, IVU and urological studies, with the positioning notes and every labelled structure.</p>
+<div class="box"><b>Tip</b>You can still use the original lab file in Drive to practise clicking the markers. This page turns its content into explanations and questions.</div>`,
+  prev: ["chapter9.html", "Previous Chapter"],
+  next: ["final.html", "Next: Final Practice"],
+  topics: [
+    {
+      title: "Barium swallow (oesophagus)",
+      html: `
+<table>
+<tr><th>Projection</th><th>Positioning notes</th><th>Labelled structures</th></tr>
+<tr><td><b>PA oblique (RAO)</b></td><td>Prone, <b>left side raised 35–40°</b>; CR <b>T5–T6</b>; expose <b>immediately after the last bolus</b> of thick barium</td><td>Oesophagus, thoracic vertebra, heart, oesophagogastric junction</td></tr>
+<tr><td><b>Left lateral</b></td><td>True lateral, recumbent or erect, <b>arms over the head</b>; CR T5–T6; swallow before exposure</td><td>Ribs, oesophagus, thoracic vertebra, heart shadow</td></tr>
+<tr><td><b>AP</b></td><td>Supine or erect, no rotation; CR <b>1 in below the sternal angle (T5)</b></td><td>Oesophagus, thoracic vertebra, oesophagogastric junction, fundus of stomach</td></tr>
+</table>
+<div class="box"><b>Why RAO?</b>The RAO moves the oesophagus away from the spine and over the heart shadow, so it isn't hidden by the vertebrae.</div>`,
+      quiz: [
+        ["For the RAO oesophagus, the patient is prone with the left side raised:", "35–40°", "10–15°", "60–70°", "90°"],
+        ["The CR for oesophagus views is at:", "T5–T6", "L2", "C3", "The iliac crest"],
+        ["For the RAO oesophagus, the exposure is taken:", "Immediately after the last bolus of barium", "10 minutes after swallowing", "Before any barium", "On full expiration with no barium"],
+        ["For the lateral oesophagus, the arms are:", "Over the head", "By the sides", "Behind the back", "On the hips"],
+        ["Where the oesophagus joins the stomach is the:", "Oesophagogastric junction", "Pylorus", "Duodenal bulb", "Rectosigmoid junction"]
+      ]
+    },
+    {
+      title: "UGI series (stomach and duodenum)",
+      html: `
+<table>
+<tr><th>Projection</th><th>Positioning</th><th>What it shows</th></tr>
+<tr><td><b>PA oblique (RAO)</b></td><td>Prone, left side raised <b>40–70°</b>; CR <b>L2</b></td><td>The <b>duodenal bulb (cap)</b> and duodenal loop; pyloric region</td></tr>
+<tr><td><b>Right lateral</b></td><td>True lateral, right side down; CR to the lower costal margin, 5 cm anterior to the coronal plane</td><td>The <b>retrogastric space</b> and the posterior border of the stomach</td></tr>
+<tr><td><b>AP oblique (LPO)</b></td><td>Supine, right side raised <b>30–60°</b>; CR L2</td><td>Fundus, body, pylorus, duodenum</td></tr>
+<tr><td><b>AP</b></td><td>Supine; CR <b>L1</b></td><td><b>Barium fills the fundus</b> (it is the lowest part when supine)</td></tr>
+<tr><td><b>PA</b></td><td>Prone; CR <b>L2</b>, 1 in left of the spine</td><td><b>Barium fills the body and pyloric region</b></td></tr>
+</table>
+<div class="box"><b>Remember</b>Barium is heavy and sinks; air rises. Supine (AP) → barium in the fundus. Prone (PA) → barium in the body and pylorus.</div>`,
+      quiz: [
+        ["Which UGI position best shows the duodenal bulb (cap)?", "RAO", "AP", "Left lateral", "LPO only for the fundus"],
+        ["The right lateral stomach shows the:", "Retrogastric space", "Fundus filled with air only", "Rectum", "Gallbladder"],
+        ["On the supine AP stomach, barium fills the:", "Fundus", "Pylorus", "Duodenal bulb", "Oesophagus"],
+        ["On the prone PA stomach, barium fills the:", "Body and pyloric region", "Fundus only", "Oesophagus", "Rectum"],
+        ["For the LPO stomach, the patient is supine with the ___ side raised 30–60°.", "Right", "Left", "Anterior", "Posterior"]
+      ]
+    },
+    {
+      title: "Small bowel follow-through and barium enema",
+      html: `
+<h3>Small bowel follow-through (SBFT)</h3>
+<ul>
+<li>First (immediate) AP is positioned <b>higher to include the stomach</b>. Labels: stomach, duodenum, jejunum, lumbar vertebra.</li>
+<li><b>Mark the time</b> from ingestion on every film. Films are repeated every <b>15–30 min</b> until barium reaches the <b>ascending colon (2–3 h)</b>. CR to the <b>iliac crest</b>.</li>
+</ul>
+<h3>Barium enema (large intestine)</h3>
+<table>
+<tr><th>Projection</th><th>Criteria / note</th></tr>
+<tr><td>PA (single contrast)</td><td>Prone, CR iliac crest. Labels: transverse, ascending, descending colon, caecum, ileum, sigmoid, rectum, retention tip.</td></tr>
+<tr><td><b>RAO</b> (left side raised 35–45°)</td><td><b>Right colic (hepatic) flexure</b> open; ascending colon well shown.</td></tr>
+<tr><td><b>LAO</b> (right side raised 35–45°)</td><td><b>Left colic (splenic) flexure</b> open; descending colon well shown.</td></tr>
+<tr><td>Left lateral rectum</td><td>True lateral; CR to the ASIS. Shows the rectum, rectosigmoid junction, sigmoid and sacrum.</td></tr>
+<tr><td><b>Right lateral decubitus</b> (AP)</td><td>Air rises to the <b>left colic flexure and descending colon</b>.</td></tr>
+<tr><td><b>Left lateral decubitus</b> (PA)</td><td>Air rises to the <b>right colic flexure and ascending colon</b>.</td></tr>
+<tr><td>PA axial</td><td>CR angled <b>30–40° caudad</b> (cephalad for AP) to show the <b>rectosigmoid</b> region.</td></tr>
+</table>`,
+      quiz: [
+        ["During an SBFT, every film must be marked with the:", "Time since barium ingestion", "Patient's weight", "kV used", "Room number"],
+        ["SBFT films are repeated until barium reaches the:", "Ascending colon", "Rectum", "Oesophagus", "Stomach fundus"],
+        ["Which barium enema oblique opens the right colic (hepatic) flexure?", "RAO", "LAO", "Left lateral", "AP axial"],
+        ["On a right lateral decubitus barium enema, air rises to the:", "Left colic flexure and descending colon", "Right colic flexure and ascending colon", "Rectum", "Caecum only"],
+        ["The PA axial barium enema best shows the:", "Rectosigmoid region", "Caecum", "Hepatic flexure", "Appendix"]
+      ]
+    },
+    {
+      title: "Biliary tract: T-tube cholangiogram and PTC",
+      html: `
+<ul>
+<li><b>Post-operative (T-tube) cholangiogram</b>: after cholecystectomy, contrast is injected through the <b>T-tube</b> to outline the biliary tree. Labels: T-tube and its external limb, intrahepatic bile ducts, common hepatic duct, common bile duct, contrast entering the duodenum.</li>
+<li><b>PTC (percutaneous transhepatic cholangiogram)</b>: a needle or catheter through the liver into the ducts. The lab shows:
+  <ul><li><b>dilated ducts</b> (intrahepatic and common bile duct), with a <b>pigtail drainage catheter</b>;</li><li>a <b>gallstone trapped in the duct</b>, seen as a <b>filling defect</b>;</li><li>the same duct <b>after removal of the stone</b> through the drainage catheter, with contrast flowing into the duodenum.</li></ul></li>
+</ul>
+<div class="box"><b>Key idea</b>Contrast reaching the <b>duodenum</b> means the duct is open (patent).</div>`,
+      quiz: [
+        ["A T-tube cholangiogram is done:", "After cholecystectomy, through the T-tube", "Before any surgery, by mouth", "Through the rectum", "Through a urinary catheter"],
+        ["PTC stands for:", "Percutaneous transhepatic cholangiogram", "Post-tube cystogram", "Pelvic tract contrast", "Pyelo-transurethral catheter"],
+        ["A gallstone in the bile duct on a cholangiogram appears as a:", "Filling defect", "Bright white line", "Air bubble only", "Normal duct"],
+        ["Contrast entering the duodenum shows the bile duct is:", "Patent (open)", "Completely blocked", "Ruptured", "Absent"],
+        ["The curled catheter used for drainage in PTC is a:", "Pigtail catheter", "T-tube", "Foley catheter", "Retention tip"]
+      ]
+    },
+    {
+      title: "IVU and urological studies",
+      html: `
+<h3>IVU series (in order)</h3>
+<ol>
+<li><b>Preliminary (control) film</b>: supine AP abdomen from the diaphragm to the <b>symphysis pubis</b>, CR midline at <b>L3</b>. Checks bowel preparation, exposure and <b>calcifications</b> (stones).</li>
+<li><b>Control film of the renal areas</b>: vertical CR at L3.</li>
+<li><b>End of injection: nephrogram</b>. Renal parenchyma opacified by contrast in the tubules.</li>
+<li><b>5-minute film</b>: early excretion into the pelvicalyceal systems; check that it is <b>symmetrical</b>.</li>
+<li><b>15-minute film</b>: pelvicalyceal systems and ureters (pelviureteric junction, ureters, bladder).</li>
+<li><b>Bladder film</b>: <b>15° caudal</b>, centred <b>5 cm above the symphysis pubis</b>.</li>
+<li><b>Post-micturition film</b>: shows bladder emptying and the lower ureters returning to normal.</li>
+</ol>
+<h3>Urological studies</h3>
+<ul>
+<li><b>Retrograde urogram</b>: the urologist places <b>ureteric catheters</b> via a cystoscope. A scout checks catheter position; then <b>3–5 ml contrast</b> per catheter fills the pelvicalyceal systems and ureters.</li>
+<li><b>AP cystogram</b>: <b>150–500 ml</b> diluted contrast through a catheter; AP with the tube angled <b>15° to the feet</b>.</li>
+<li><b>Voiding cystourethrogram</b>: spot film <b>during micturition</b> in the <b>RPO</b> position. Labels: bladder, prostatic, membranous and spongy (cavernous) urethra.</li>
+<li><b>Antegrade pyelogram / nephrostogram</b>: contrast injected into the renal pelvis through a <b>percutaneous needle or nephrostomy tube</b>, flowing down the ureter to the bladder.</li>
+</ul>`,
+      quiz: [
+        ["The IVU preliminary film is centred at:", "L3", "T7", "C7", "The symphysis pubis"],
+        ["The nephrogram phase is taken at:", "The end of injection", "60 minutes", "After voiding", "Before contrast"],
+        ["The IVU bladder film uses a CR angle of:", "15° caudal", "30° cephalad", "0°", "45° caudal"],
+        ["How much contrast is injected per catheter in a retrograde urogram?", "3–5 ml", "150–500 ml", "50 ml", "1 litre"],
+        ["The voiding cystourethrogram spot film is taken in the:", "RPO position", "Prone PA", "Lateral decubitus", "Erect PA chest"]
+      ]
+    }
+  ],
+  review: [
+    ["Which oesophagus projection puts the oesophagus between the spine and the heart?", "RAO", "AP", "Left lateral", "LPO"],
+    ["The AP oesophagus CR is placed one inch below the:", "Sternal angle (T5)", "Xiphoid", "Iliac crest", "Mastoid"],
+    ["Which structure is labelled on the AP oesophagus film along with the OG junction?", "Fundus of stomach", "Caecum", "Bladder", "T-tube"],
+    ["The UGI RAO is centred at:", "L2", "T5", "S1", "L5"],
+    ["The AP stomach is centred at:", "L1", "L4", "T5", "S2"],
+    ["Which UGI projection shows the posterior border of the stomach?", "Right lateral", "RAO", "AP", "PA"],
+    ["The first SBFT film is positioned higher to include the:", "Stomach", "Rectum", "Bladder", "Diaphragm only"],
+    ["The SBFT CR (after the first film) is at the:", "Iliac crest", "Xiphoid", "Symphysis pubis", "T7"],
+    ["The LAO barium enema best shows the:", "Left colic (splenic) flexure and descending colon", "Right colic flexure", "Rectum only", "Appendix only"],
+    ["The left lateral rectum view is centred at the:", "ASIS", "Xiphoid", "Umbilicus", "L1"],
+    ["In a left lateral decubitus barium enema, air rises to the:", "Right colic flexure and ascending colon", "Left colic flexure", "Rectum", "Stomach"],
+    ["The other name for the right colic flexure is the:", "Hepatic flexure", "Splenic flexure", "Sigmoid", "Caecum"],
+    ["The other name for the left colic flexure is the:", "Splenic flexure", "Hepatic flexure", "Ileocaecal valve", "Rectosigmoid"],
+    ["The T-tube cholangiogram outlines the:", "Biliary tree", "Urinary tract", "Colon", "Oesophagus"],
+    ["The IVU control film must include from the diaphragm to the:", "Symphysis pubis", "Umbilicus", "L3", "Knees"],
+    ["A purpose of the IVU control film is to detect:", "Calcifications such as stones", "Contrast in the kidneys", "Air in the lungs", "Fractures of the wrist"],
+    ["The 5-minute IVU film checks that excretion is:", "Symmetrical", "Absent", "Only in the bladder", "Only on the left"],
+    ["The post-micturition film shows:", "Bladder emptying", "The nephrogram", "Calcifications only", "The colon"],
+    ["For a cystogram, the volume of diluted contrast is about:", "150–500 ml", "3–5 ml", "10 ml", "2 litres"],
+    ["An antegrade pyelogram injects contrast:", "Into the renal pelvis through a percutaneous needle/tube", "Through the urethra into the bladder", "By mouth", "Into a vein in the arm"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

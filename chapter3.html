@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 3 – Pelvic Girdle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "c3",
+  title: "Chapter 3 · Pelvic Girdle",
+  intro: `<p>The bones of the pelvis, male vs female pelvis, the AP pelvis and the bilateral frog-leg, and what each one should show.</p>
+<div class="box"><b>Source</b>Videos 5–6 are over Drive's 10 MB download limit, so this chapter is built from standard pelvic positioning plus the "Hip Bone of the Pelvis" slides in video 7. Send me videos 5–6 and I'll match it to them exactly.</div>`,
+  prev: ["chapter2.html", "Previous Chapter"],
+  next: ["chapter4.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Anatomy of the pelvic girdle",
+      html: `
+<ul>
+<li>The pelvis is made of <b>two hip bones</b> (os coxae), the <b>sacrum</b> and the <b>coccyx</b>.</li>
+<li>Each hip bone is three fused bones: <b>ilium</b> (top, wing-shaped), <b>ischium</b> (bottom/back, you sit on it) and <b>pubis</b> (front). All three meet at the <b>acetabulum</b>, the hip socket.</li>
+<li>Landmarks: <b>iliac crest</b> (top edge of the ilium; at about <b>L4–L5</b>), <b>ASIS</b> (anterior superior iliac spine), <b>ischial tuberosity</b>, <b>symphysis pubis</b> (joint between the two pubic bones), <b>obturator foramen</b> (the large hole formed by the ischium and pubis).</li>
+<li>Joints: <b>sacroiliac (SI) joints</b> at the back, <b>symphysis pubis</b> at the front, and the <b>hip joints</b>.</li>
+</ul>
+<div class="box"><b>Video 7 labels</b>Hip bone of the pelvis: iliac crest, ilium, acetabulum, ischium, pubis, hip joint.</div>`,
+      quiz: [
+        ["The three bones that fuse to form each hip bone are:", "Ilium, ischium, pubis", "Sacrum, coccyx, femur", "Ilium, femur, tibia", "Pubis, patella, sacrum"],
+        ["All three hip bones meet at the:", "Acetabulum", "Symphysis pubis", "Iliac crest", "Obturator foramen"],
+        ["The iliac crest is at about the level of:", "L4–L5", "T7", "C7", "S3"],
+        ["The joint between the two pubic bones is the:", "Symphysis pubis", "Sacroiliac joint", "Hip joint", "Acetabulum"],
+        ["The large opening formed by the ischium and pubis is the:", "Obturator foramen", "Foramen magnum", "Intervertebral foramen", "Acetabulum"]
+      ]
+    },
+    {
+      title: "Male vs female pelvis",
+      html: `
+<table>
+<tr><th></th><th>Male</th><th>Female</th></tr>
+<tr><td>Overall shape</td><td>Narrower, deeper</td><td>Wider, shallower</td></tr>
+<tr><td>Pelvic inlet</td><td>Heart-shaped, smaller</td><td>Round/oval, larger</td></tr>
+<tr><td>Pubic arch angle</td><td><b>Acute</b> (less than 90°)</td><td><b>Obtuse</b> (more than 90°)</td></tr>
+<tr><td>Ilia</td><td>More vertical</td><td>More flared</td></tr>
+</table>
+<ul>
+<li><b>Greater (false) pelvis</b>: above the pelvic brim; part of the abdomen.</li>
+<li><b>Lesser (true) pelvis</b>: below the brim; this is the birth canal.</li>
+</ul>`,
+      quiz: [
+        ["The female pubic arch angle is usually:", "Obtuse (greater than 90°)", "Acute (less than 90°)", "Exactly 45°", "Absent"],
+        ["The male pelvic inlet is usually:", "Heart-shaped and smaller", "Round and larger", "Square", "Absent"],
+        ["The true (lesser) pelvis lies:", "Below the pelvic brim", "Above the iliac crest", "In the chest", "Inside the femur"],
+        ["The female pelvis is generally:", "Wider and shallower", "Narrower and deeper", "Identical to the male", "Smaller in every way"],
+        ["The false (greater) pelvis is part of the:", "Abdominal cavity", "Birth canal", "Thorax", "Lower limb"]
+      ]
+    },
+    {
+      title: "AP pelvis and bilateral frog-leg",
+      html: `
+<h3>AP pelvis</h3>
+<ul>
+<li>Patient supine; feet and legs <b>internally rotated 15–20°</b>.</li>
+<li>Why? The femoral necks are angled forward (anteversion). Internal rotation puts the <b>femoral necks in full profile</b> (no foreshortening).</li>
+<li>Check: the <b>greater trochanters</b> are in profile and the <b>lesser trochanters are barely seen</b> (or not at all).</li>
+<li>CR: midway between the ASIS level and the symphysis pubis (about 5 cm below the ASIS level).</li>
+<li>Symmetry: the <b>iliac wings</b> and <b>obturator foramina</b> should look equal, which means no rotation.</li>
+</ul>
+<h3>Bilateral frog-leg (modified Cleaves)</h3>
+<ul>
+<li>Knees flexed and thighs <b>abducted about 45°</b> from vertical, with the soles of the feet together.</li>
+<li>Shows both femoral heads and necks laterally; common for children (e.g. hip dysplasia, slipped epiphysis).</li>
+<li><b>Never</b> do it if a <b>hip fracture</b> is suspected.</li>
+</ul>`,
+      quiz: [
+        ["For an AP pelvis, the feet are internally rotated:", "15–20°", "45°", "90°", "Not at all"],
+        ["Internal rotation on the AP pelvis puts the ___ in full profile.", "Femoral necks", "Patellae", "Iliac crests", "Sacral foramina"],
+        ["On a correct AP pelvis, the lesser trochanters are:", "Barely seen or not seen", "Fully in profile", "Larger than the greater trochanters", "Over the acetabulum"],
+        ["Equal obturator foramina and iliac wings on the AP pelvis mean:", "No rotation", "Full inspiration", "Fracture", "Male pelvis"],
+        ["The frog-leg view should NOT be done when:", "A hip fracture is suspected", "The patient is a child", "Both hips are imaged", "The patient is supine"]
+      ]
+    }
+  ],
+  review: [
+    ["The pelvic girdle consists of:", "Two hip bones, the sacrum and the coccyx", "The femur and patella", "The lumbar spine only", "The ribs and sternum"],
+    ["The topmost part of the hip bone is the:", "Ilium", "Ischium", "Pubis", "Femur"],
+    ["The part of the hip bone you sit on is the:", "Ischial tuberosity", "Iliac crest", "ASIS", "Pubic arch"],
+    ["ASIS stands for:", "Anterior superior iliac spine", "Acetabular superior ischial surface", "Anterior sacral iliac segment", "Articular spine of the ischium"],
+    ["The SI joints connect the:", "Sacrum and ilia", "Pubic bones", "Femur and acetabulum", "Lumbar vertebrae"],
+    ["The hip socket is the:", "Acetabulum", "Glenoid cavity", "Olecranon fossa", "Obturator foramen"],
+    ["The pubic arch angle in males is usually:", "Acute (less than 90°)", "Obtuse (greater than 90°)", "180°", "Absent"],
+    ["The birth canal is the:", "True (lesser) pelvis", "False (greater) pelvis", "Iliac fossa", "Acetabulum"],
+    ["For an AP pelvis the patient is usually:", "Supine", "Prone", "Erect lateral", "Decubitus"],
+    ["The CR for an AP pelvis is about:", "5 cm below the ASIS level, in the midline", "At the xiphoid", "At the knee", "At the umbilicus exactly"],
+    ["Feet rotated externally on an AP pelvis would make the lesser trochanters:", "More visible", "Disappear", "Look smaller", "Become the greater trochanters"],
+    ["The greater trochanters on a good AP pelvis are:", "In profile laterally", "Hidden behind the femoral neck", "Over the sacrum", "Not included"],
+    ["The bilateral frog-leg view is also called the:", "Modified Cleaves method", "Danelius-Miller method", "Grashey method", "Towne method"],
+    ["For the frog-leg, the thighs are abducted about:", "45° from vertical", "5°", "90° from horizontal", "0°"],
+    ["The frog-leg view is often used in children to assess:", "Hip dysplasia or a slipped capital femoral epiphysis", "Epiglottitis", "Pneumonia", "Carpal fractures"],
+    ["Why do the femoral necks need internal rotation on an AP?", "They are angled forward (anteverted), so they look foreshortened otherwise", "They are too short", "To show the patella", "To include the iliac crest"],
+    ["The obturator foramen is formed by the:", "Ischium and pubis", "Ilium and sacrum", "Femur and tibia", "Coccyx and sacrum"],
+    ["The iliac crest is a landmark for:", "L4–L5", "T1", "C4", "S5"],
+    ["The joint at the front of the pelvis is the:", "Symphysis pubis", "SI joint", "Hip joint", "Lumbosacral joint"],
+    ["If a patient arrives after a fall with a shortened, externally rotated leg, you should:", "Do the AP without rotating the leg; no frog-leg", "Do a frog-leg first", "Internally rotate the leg forcefully", "Skip imaging"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>
